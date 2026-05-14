@@ -1,0 +1,10 @@
+{
+  "tasks": [
+    {
+      "id": 975355343188135937,
+      "job_id": "231ef417-c548-488d-ab87-ea8aa59054ba",
+      "query": "REPLICATE [sync_11812] SELECT * FROM [test].[sync_11812]",
+      "is_active": true
+    }
+  ]
+}

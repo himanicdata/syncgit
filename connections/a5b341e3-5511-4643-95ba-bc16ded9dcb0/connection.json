@@ -1,0 +1,24 @@
+{
+  "id": "a5b341e3-5511-4643-95ba-bc16ded9dcb0",
+  "display_name": "Mysqlwork1",
+  "name": "mysqlwork1",
+  "connector": {
+    "name": "CData MySQL",
+    "version": "latest"
+  },
+  "properties": {
+    "Server": "Localhost",
+    "AuthScheme": "Password",
+    "Password": "SECURE:0Fw5GaL1x810zYLis+t8HF6SEHrFMpAEWGsJkDK2sjRcX//my3CVMY8skR4k+BibtUk4P8nkhzEb",
+    "Database": "test",
+    "Port": "3306",
+    "User": "root"
+  },
+  "labels": [],
+  "settings": {
+    "verbosity": 0,
+    "use_cdata_callback_url": 0,
+    "metadata_refresh_interval": 3600,
+    "use_sync_proxy": 0
+  }
+}
